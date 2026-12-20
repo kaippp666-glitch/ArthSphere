@@ -239,3 +239,5 @@ MongoDB backup scripts are provided under `scripts/`:
 - All monetary values use server-validated safe integers (paise), preventing client-side total tampering and floating-point precision errors.
 - Includes Helmet headers, strict CORS allowlisting, request payload caps (`256kb`), input sanitization, auth/API rate limiters, rotating refresh tokens with reuse revocation, and HMAC webhook signature verification.
 - Legacy stock-trading prototype endpoints (`/allHoldings`, `/allPositions`, `/newOrder`) are disabled by default in production unless `ENABLE_LEGACY_TRADING_ROUTES=true`.
+#   F i n a n c e -  
+ 
